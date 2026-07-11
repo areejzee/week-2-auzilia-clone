@@ -29,7 +29,7 @@ img {
   max-width: 100%;
 }
 
-/* Header */
+
 .site-header {
   display: flex;
   align-items: center;
@@ -104,9 +104,11 @@ img {
   background: #2b2320;
 }
 
-/* Hero */
+
 .hero {
-  background: #5b7052;
+  background: linear-gradient(rgba(43,35,32,0.55), rgba(43,35,32,0.55)), url('../assets/images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
   color: white;
   text-align: center;
   padding: 100px 24px;
@@ -123,7 +125,7 @@ img {
   margin: 0 auto 24px;
 }
 
-/* Page hero (Story, Menu, Contact) */
+
 .page-hero {
   background: #5b7052;
   color: white;
@@ -135,7 +137,7 @@ img {
   color: white;
 }
 
-/* Family strip */
+
 .family-strip {
   text-align: center;
   padding: 60px 24px;
@@ -146,7 +148,7 @@ img {
   margin-bottom: 12px;
 }
 
-/* Gift card */
+
 .gift-card {
   background: #a63a34;
   color: white;
@@ -167,7 +169,7 @@ img {
   color: white;
 }
 
-/* About intro / story blocks */
+
 .about-intro, .story-block {
   display: flex;
   align-items: center;
@@ -184,8 +186,8 @@ img {
 .about-image, .story-image {
   flex: 1;
   height: 300px;
-  background: #cfc3ae;
   border-radius: 6px;
+  object-fit: cover;
 }
 
 .about-text, .story-text {
@@ -217,7 +219,7 @@ img {
   background: #f0e9dd;
 }
 
-/* Menu CTA */
+
 .menu-cta {
   text-align: center;
   padding: 60px 24px;
@@ -234,7 +236,7 @@ img {
   margin-bottom: 20px;
 }
 
-/* FAQ */
+
 .faq {
   max-width: 700px;
   margin: 0 auto;
@@ -283,7 +285,7 @@ img {
   max-height: 200px;
 }
 
-/* Hours */
+
 .hours {
   max-width: 500px;
   margin: 0 auto;
@@ -302,7 +304,7 @@ img {
   border-bottom: 1px solid #e5ddd2;
 }
 
-/* Enquiry CTA */
+
 .enquiry-cta {
   background: #5b7052;
   color: white;
@@ -319,7 +321,7 @@ img {
   margin-bottom: 20px;
 }
 
-/* Menu page */
+
 .menu-section {
   max-width: 700px;
   margin: 0 auto;
@@ -347,7 +349,7 @@ img {
   font-size: 0.9rem;
 }
 
-/* Contact page */
+
 .contact-info {
   display: flex;
   justify-content: center;
@@ -451,7 +453,7 @@ form button {
   display: block;
 }
 
-/* Footer */
+
 .site-footer {
   background: #2b2320;
   color: #cfc3ae;
@@ -480,7 +482,7 @@ form button {
   font-size: 0.8rem;
 }
 
-/* Scroll animation helper */
+
 .fade-in {
   opacity: 0;
   transform: translateY(20px);
@@ -492,7 +494,7 @@ form button {
   transform: translateY(0);
 }
 
-/* Responsive */
+
 @media (max-width: 900px) {
   .main-nav {
     display: none;
